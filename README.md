@@ -1,7 +1,6 @@
-# 👻 Bruce's Ghostty 配置
+#Ghostty 配置
 
 **Claude Code 的最佳伴侣配置**  
-零报错 · 左右分屏 · 一键放大 · 毛玻璃紫色主题
 
 ## 亮点
 - **Cmd + D** 一键左右添加屏幕（写代码 + debug 两不误）
@@ -15,16 +14,4 @@
 2. 重载：**Cmd + Shift + ,**
 3. 推荐搭配：`brew install --cask claude-code starship fastfetch btop`
 
-喜欢就点个 ⭐ 吧～欢迎 PR 一起优化！
-
-Made with ❤️ for Claude users
-
-## Star History
-
-<a href="https://www.star-history.com/?repos=BruceLanLan%2Fbruceblue-ghostty-config&type=date&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/image?repos=BruceLanLan/bruceblue-ghostty-config&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/image?repos=BruceLanLan/bruceblue-ghostty-config&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/image?repos=BruceLanLan/bruceblue-ghostty-config&type=date&legend=top-left" />
- </picture>
-</a>
+喜欢就点个 ⭐ 吧
