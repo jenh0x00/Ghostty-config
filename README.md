@@ -1,4 +1,4 @@
-#Ghostty 配置
+Ghostty 配置
 
 **Claude Code 的最佳伴侣配置**  
 
